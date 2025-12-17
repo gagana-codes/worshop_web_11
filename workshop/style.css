@@ -1,0 +1,35 @@
+h1{
+    background-color: rgb(246, 255, 127);
+    color: rgba(219, 18, 18, 0.568);
+    text-align: center;
+    font-family: cursive;
+    font-size: 100px;
+    font-weight: bolder;
+    border: 50px sienna;
+    border-radius: 50%;
+    padding: 80px;
+    margin: 10px;
+    background-image: url("virat.jpg");
+}
+h2:hover{
+    color: chartreuse;
+    background-color: brown;
+}
+h2{
+background-color: chartreuse;
+    color: rgb(226, 141, 43);
+    text-align: left;
+    font-family:cursive;
+    font-size: 50px;
+    font-weight: bolder;
+}
+h3{
+    background-color: rgb(255, 71, 215);
+    color: rgb(71, 255, 117);
+}
+h4{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: lighter;
+}
+
